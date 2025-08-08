@@ -1,0 +1,21 @@
+.cssform 
+{
+    display: grid;
+    gap:20px;
+    margin-bottom: 20px;
+}
+
+.cssCard{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.cssCardImg{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.cssCardButton{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

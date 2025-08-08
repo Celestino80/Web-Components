@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  <title>UCAN Componentes Usandos</title>
+</head>
+<body>
+  <h1>Exemplo de Componentes </h1>
+
+  <div class="cssBotao">
+    <h2>Botão</h2>
+    <uc-button onclick="oi()">Clique Aqui</uc-button>
+  </div>
+  <script>
+    function oi(){
+      alert("clicado")
+    }
+  </script>
+    <div class="cssGBotao">
+      <h2>Grupo de Botões</h2>
+        <uc-grupo-Botao>
+          <uc-button>Primeiro</uc-button>
+          <uc-button>Segundo</uc-button>
+          <uc-button>Terceiro</uc-button>
+        </uc-grupo-Botao>
+    </div>
+    
+    <div class="cssNavbar">
+      <h2>Navbar</h2>
+        <uc-nav>
+            <a href="">Inicio</a>
+            <a href="">Contactos</a>
+            <a href="">Sobre</a>
+        </uc-nav>
+    </div>
+
+    <div class="cssbreadcrumbs">
+      <h2>Breadcrumbs</h2>
+      <uc-breadcrumbs>
+        <a href="">Inicio</a>
+        <a href="">Contactos</a>
+        <a href="">Sobre</a></a>
+    </uc-breadcrumbs>
+    </div>
+    
+    <div class="cssform">
+      <h2>Inputs</h2> 
+      <uc-input type="text" placeholder="Texto"></uc-input>
+      <uc-input type="number" placeholder="numero"></uc-input>
+      <uc-input type="date"></uc-input>
+      <uc-checkbox label="Luanda"></uc-checkbox>
+      <uc-checkbox label="Moxico"></uc-checkbox>
+      <uc-checkbox label="Benguela"></uc-checkbox>
+  </div>
+
+    <div class="cssTable">
+      <uc-tabela>
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>idade</th> 
+           </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>João Guimaraẽs</td>
+              <td>20</td>
+            </tr>
+            <tr>
+              <td>Gustavo André</td>
+              <td>23</td>
+            </tr>
+          </tbody>
+        </table>
+      </uc-tabela>
+    </div>
+  
+  <uc-card-section>
+
+    <div class="cssCard">
+      <uc-card>
+        <span slot="titulo">Título do Card</span>
+        <span slot="conteudo">Este é o conteúdo do card,  do card totalmente personalizado.</span>
+      </uc-card>
+    </div>  
+
+    <div class="cssCardImage">
+      <uc-cardimg>
+        <img slot="image" src="/imgs/nature1.jpg"/>
+        <h2 slot="titulo">Cartão com Imagem</h2>
+        <span slot="conteudo">
+          Cartões com imagens são perfeitos para produtos, artigos ou portfólios.
+        </span>
+      </uc-cardimg>  
+    </div>
+  
+    <div class="cssCardButton">
+      <uc-card-button>
+      <h2 slot="titulo">Cartão Interativo</h2>
+      <p slot="conteudo">
+        Inclui um botão de ação. Ótimo para chamadas à ação e interações do utilizador.
+      </p>
+      <span slot="button">Agir</span>
+    </uc-card-button>
+    </div> 
+
+    <div class="cssCardImageButton">
+      <uc-card-img-button>
+        <img slot="image" src="/imgs/nature1.jpg" alt="Imagem de Exemplo" />
+        <h2 slot="titulo">Cartão Interativo</h2>
+        <p slot="conteudo">
+        Inclui um botão de ação. Ótimo para chamadas à ação e interações do utilizador.
+      </p>
+      <span slot="button">Agir</span>
+    </uc-card-img-button>
+    </div>  
+  </uc-card-section>
+
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
